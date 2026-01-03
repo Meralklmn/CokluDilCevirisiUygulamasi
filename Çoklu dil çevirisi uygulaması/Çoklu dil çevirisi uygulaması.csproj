@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Çoklu_dil_çevirisi_uygulaması</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CokluDilSozlugu.Application\CokluDilSozlugu.Application.csproj" />
+    <ProjectReference Include="..\CokluDilSozlugu.Domain\CokluDilSozlugu.Domain.csproj" />
+    <ProjectReference Include="..\CokluDilSozlugu.Infrastructure\CokluDilSozlugu.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
